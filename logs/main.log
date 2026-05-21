@@ -1,0 +1,516 @@
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Sanford Group'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Sanford Group'
+Opening New Account page
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Bins Group'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Bins Group'
+Opening New Account page
+Adding new account with name: 'Bins Group'
+Adding new account with name: 'Bins Group'
+Input wrapper initialized for label: 'Name'
+Writing 'Bins Group' in to 'Name'
+Input wrapper initialized for label: 'Office Phone'
+Writing '819.870.8818' in to 'Office Phone'
+Input wrapper initialized for label: 'Fax'
+Writing '168.107.9900' in to 'Fax'
+Input wrapper initialized for label: 'Website'
+Writing 'www.maximina-powlowski.name' in to 'Website'
+AddressTextarea initialized for label: 'Street' in address: 'Billing Address'
+Writing '80144 Crist Union' in to 'Street' in address 'Billing Address'
+AddressTextarea initialized for label: 'Street' in address: 'Shipping Address'
+Writing '80144 Crist Union' in to 'Street' in address 'Shipping Address'
+Select wrapper initialized for label: 'Type'
+Selecting 'Investor' inside select 'Type'
+Select wrapper initialized for label: 'Industry'
+Selecting 'Banking' inside select 'Industry'
+Clicking Save button
+Account 'Bins Group' saved
+BasePage initialized with timeout 10s
+Clicking Save button
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Jones and Sons'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Jones and Sons'
+Opening New Account page
+Adding new account with name: 'Jones and Sons'
+Adding new account with name: 'Jones and Sons'
+Input wrapper initialized for label: 'Name'
+Writing 'Jones and Sons' in to 'Name'
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Krajcik, Fritsch and Farrell'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Krajcik, Fritsch and Farrell'
+Opening New Account page
+Adding new account with name: 'Krajcik, Fritsch and Farrell'
+Adding new account with name: 'Krajcik, Fritsch and Farrell'
+Input wrapper initialized for label: 'Name'
+Writing 'Krajcik, Fritsch and Farrell' in to 'Name'
+Input wrapper initialized for label: 'Office Phone'
+Writing '(580) 806-8307' in to 'Office Phone'
+Input wrapper initialized for label: 'Fax'
+Writing '966-312-4714 x47496' in to 'Fax'
+Input wrapper initialized for label: 'Website'
+Writing 'www.marylyn-roob.co' in to 'Website'
+AddressTextarea initialized for label: 'Street' in address: 'Billing Address'
+Writing '8805 Kihn Plains' in to 'Street' in address 'Billing Address'
+AddressTextarea initialized for label: 'Street' in address: 'Shipping Address'
+Writing '8805 Kihn Plains' in to 'Street' in address 'Shipping Address'
+Select wrapper initialized for label: 'Type'
+Selecting 'Investor' inside select 'Type'
+Select wrapper initialized for label: 'Industry'
+Selecting 'Banking' inside select 'Industry'
+Clicking Save button
+Account 'Krajcik, Fritsch and Farrell' saved
+BasePage initialized with timeout 10s
+Clicking Save button
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Schmeler, Rau and Baumbach'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Schmeler, Rau and Baumbach'
+Opening New Account page
+Adding new account with name: 'Schmeler, Rau and Baumbach'
+Adding new account with name: 'Schmeler, Rau and Baumbach'
+Input wrapper initialized for label: 'Name'
+Writing 'Schmeler, Rau and Baumbach' in to 'Name'
+Input wrapper initialized for label: 'Office Phone'
+Writing '(233) 678-2298 x201' in to 'Office Phone'
+Input wrapper initialized for label: 'Fax'
+Writing '1-061-533-1545' in to 'Fax'
+Input wrapper initialized for label: 'Website'
+Writing 'www.jeffery-hegmann.biz' in to 'Website'
+AddressTextarea initialized for label: 'Street' in address: 'Billing Address'
+Writing '196 Berge Via' in to 'Street' in address 'Billing Address'
+AddressTextarea initialized for label: 'Street' in address: 'Shipping Address'
+Writing '196 Berge Via' in to 'Street' in address 'Shipping Address'
+Select wrapper initialized for label: 'Type'
+Selecting 'Investor' inside select 'Type'
+Select wrapper initialized for label: 'Industry'
+Selecting 'Banking' inside select 'Industry'
+Clicking Save button
+Account 'Schmeler, Rau and Baumbach' saved
+BasePage initialized with timeout 10s
+Clicking Save button
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Schroeder and Sons'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Schroeder and Sons'
+Opening New Account page
+Adding new account with name: 'Schroeder and Sons'
+Adding new account with name: 'Schroeder and Sons'
+Input wrapper initialized for label: 'Name'
+Writing 'Schroeder and Sons' in to 'Name'
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Goldner, Osinski and Rutherford'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Goldner, Osinski and Rutherford'
+Opening New Account page
+Adding new account with name: 'Goldner, Osinski and Rutherford'
+Adding new account with name: 'Goldner, Osinski and Rutherford'
+Input wrapper initialized for label: 'Name'
+Writing 'Goldner, Osinski and Rutherford' in to 'Name'
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Kuphal, Schimmel and Zemlak'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Kuphal, Schimmel and Zemlak'
+Opening New Account page
+Adding new account with name: 'Kuphal, Schimmel and Zemlak'
+Adding new account with name: 'Kuphal, Schimmel and Zemlak'
+Input wrapper initialized for label: 'Account Name'
+Writing 'Kuphal, Schimmel and Zemlak' in to 'Account Name'
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Brekke Inc'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Brekke Inc'
+Opening New Account page
+Adding new account with name: 'Brekke Inc'
+Adding new account with name: 'Brekke Inc'
+Input wrapper initialized for label: 'Name'
+Writing 'Brekke Inc' in to 'Name'
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Skiles-Bartell'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Skiles-Bartell'
+Opening New Account page
+Adding new account with name: 'Skiles-Bartell'
+Adding new account with name: 'Skiles-Bartell'
+Input wrapper initialized for label: 'Name'
+Writing 'Skiles-Bartell' in to 'Name'
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Walker-Swift'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Walker-Swift'
+Opening New Account page
+Adding new account with name: 'Walker-Swift'
+Adding new account with name: 'Walker-Swift'
+Input wrapper initialized for label: 'Name'
+Writing 'Walker-Swift' in to 'Name'
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Goldner, Mitchell and Hodkiewicz'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Goldner, Mitchell and Hodkiewicz'
+Opening New Account page
+Adding new account with name: 'Goldner, Mitchell and Hodkiewicz'
+Adding new account with name: 'Goldner, Mitchell and Hodkiewicz'
+Input wrapper initialized for label: 'Name'
+Writing 'Goldner, Mitchell and Hodkiewicz' in to 'Name'
+Input wrapper initialized for label: 'Office Phone'
+Writing '1-420-030-0777' in to 'Office Phone'
+Input wrapper initialized for label: 'Fax'
+Writing '1-694-143-7371' in to 'Fax'
+Input wrapper initialized for label: 'Website'
+Writing 'www.newton-leuschke.name' in to 'Website'
+AddressTextarea initialized for label: 'Street' in address: 'Billing Address'
+Writing '8026 Connelly Lane' in to 'Street' in address 'Billing Address'
+AddressTextarea initialized for label: 'Street' in address: 'Shipping Address'
+Writing '8026 Connelly Lane' in to 'Street' in address 'Shipping Address'
+Select wrapper initialized for label: 'Type'
+Selecting 'Investor' inside select 'Type'
+Select wrapper initialized for label: 'Industry'
+Selecting 'Banking' inside select 'Industry'
+Clicking Save button
+Account 'Goldner, Mitchell and Hodkiewicz' saved
+BasePage initialized with timeout 10s
+Clicking Save button
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Haag Inc'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Haag Inc'
+Opening New Account page
+Adding new account with name: 'Haag Inc'
+Adding new account with name: 'Haag Inc'
+Input wrapper initialized for label: 'Name'
+Writing 'Haag Inc' in to 'Name'
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Mosciski, Roberts and Grant'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Mosciski, Roberts and Grant'
+Opening New Account page
+Adding new account with name: 'Mosciski, Roberts and Grant'
+Adding new account with name: 'Mosciski, Roberts and Grant'
+Input wrapper initialized for label: 'Name'
+Writing 'Mosciski, Roberts and Grant' in to 'Name'
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Simonis-Heidenreich'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Simonis-Heidenreich'
+Opening New Account page
+Adding new account with name: 'Simonis-Heidenreich'
+Adding new account with name: 'Simonis-Heidenreich'
+Input wrapper initialized for label: 'Name'
+Writing 'Simonis-Heidenreich' in to 'Name'
+Input wrapper initialized for label: 'Office Phone'
+Writing '082-429-2312 x05797' in to 'Office Phone'
+Input wrapper initialized for label: 'Fax'
+Writing '1-376-358-0424 x166' in to 'Fax'
+Input wrapper initialized for label: 'Website'
+Writing 'www.talia-collier.org' in to 'Website'
+AddressTextarea initialized for label: 'Street' in address: 'Billing Address'
+Writing '0784 Herb Underpass' in to 'Street' in address 'Billing Address'
+AddressTextarea initialized for label: 'Street' in address: 'Shipping Address'
+Writing '0784 Herb Underpass' in to 'Street' in address 'Shipping Address'
+Select wrapper initialized for label: 'Type'
+Selecting 'Investor' inside select 'Type'
+Select wrapper initialized for label: 'Industry'
+Selecting 'Banking' inside select 'Industry'
+Clicking Save button
+Save button clicked
+Account 'Simonis-Heidenreich' saved
+BasePage initialized with timeout 10s
+Clicking Save button
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'Gottlieb-Fadel'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'Gottlieb-Fadel'
+Opening New Account page
+Adding new account with name: 'Gottlieb-Fadel'
+Adding new account with name: 'Gottlieb-Fadel'
+Input wrapper initialized for label: 'Name'
+Writing 'Gottlieb-Fadel' in to 'Name'
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: creating account 'King-Sporer'
+Authenticating user: 'will'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Authentication completed for user: 'will'
+Creating account: 'King-Sporer'
+Opening New Account page
+Adding new account with name: 'King-Sporer'
+Adding new account with name: 'King-Sporer'
+Input wrapper initialized for label: 'Name'
+Writing 'King-Sporer' in to 'Name'
+Input wrapper initialized for label: 'Office Phone'
+Writing '1-809-483-4418 x7652' in to 'Office Phone'
+Input wrapper initialized for label: 'Fax'
+Writing '1-679-502-0752 x2063' in to 'Fax'
+Input wrapper initialized for label: 'Website'
+Writing 'www.dominique-gislason.net' in to 'Website'
+AddressTextarea initialized for label: 'Street' in address: 'Billing Address'
+Writing '1645 Mraz Knolls' in to 'Street' in address 'Billing Address'
+AddressTextarea initialized for label: 'Street' in address: 'Shipping Address'
+Writing '1645 Mraz Knolls' in to 'Street' in address 'Shipping Address'
+Select wrapper initialized for label: 'Type'
+Selecting 'Investor' inside select 'Type'
+Select wrapper initialized for label: 'Industry'
+Selecting 'Banking' inside select 'Industry'
+Clicking Save button
+Save button clicked
+Account 'King-Sporer' saved
+BasePage initialized with timeout 10s
+Account 'King-Sporer' created
+Test completed for account 'King-Sporer'
+Tearing down browser
+Setting up browser
+BasePage initialized with timeout 10s
+LoginPage initialized
+LoginStep initialized
+BasePage initialized with timeout 10s
+AccountStep initialized
+Browser setup completed
+BasePage initialized with timeout 10s
+LoginPage initialized
+Starting test: checkAddNewContact
+Creating contact: 'Marcie Bartell'
+LoginPage opening
+Log in with credential: 'will', 'will'
+BasePage initialized with timeout 10s
+Main page is opened
+Navigating to Create Contact page
+BasePage initialized with timeout 10s
+New Contact page is opened
+Adding new contact: 'Marcie' 'Bartell'
+Input wrapper initialized for label: 'First Name'
+Writing 'Marcie' in to 'First Name'
+Input wrapper initialized for label: 'Last Name'
+Writing 'Bartell' in to 'Last Name'
+Setting Lead Source: 'Web'
+Select wrapper initialized for label: 'Lead Source'
+Selecting 'Web' inside select 'Lead Source'
+Setting Description: 'Ea dicta iure nobis sapiente libero ea.'
+AddressTextarea initialized for label: 'Description' in address: 'Description'
+Writing 'Ea dicta iure nobis sapiente libero ea.' in to 'Description' in address 'Description'
+Clicking Save button
+Contact 'Marcie' 'Bartell' saved
+BasePage initialized with timeout 10s
+Contact page is opened
+Test checkAddNewContact completed
+Tearing down browser
